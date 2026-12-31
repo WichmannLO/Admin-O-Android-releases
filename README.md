@@ -30,7 +30,26 @@ The pairing expires the day after the race.
 
 Plug the station into the USB port, and tap **OK** when Android asks for access.
 
+## Results
+
+Tap **Results** at the top of check-in to see the results, search by name or
+club, and filter by class. New results arrive a few seconds after the card is
+read on the Mac. This needs Admin-O for Mac 1.11.0 or newer.
+
+### Display for the runners
+
+Tap **Display** on the results page and choose a 4-digit code. The results fill
+the screen, one class at a time, or two in landscape. Swipe sideways to change
+class; it turns by itself when a card is read. The display suits smaller races:
+with many cards read every minute, it changes too often.
+
+To leave, tap the icon in the upper left corner five times and enter the code.
+
+Android pins the app to the screen, but visitors can still unpin it with
+Android's own gesture. Turn on the tablet's setting that asks for its PIN when
+unpinning. Unlocking the tablet after unpinning then leaves the display.
+
 ## Updating
 
-Download and install the new file in the same way. Do not uninstall first, as
+From version 1.1 the app says when there is a newer one. Download and install the new file in the same way. Do not uninstall first, as
 that removes the pairing and any check-ins not yet sent.
