@@ -1,38 +1,36 @@
-# Admin-O til Android
+# Admin-O for Android
 
-Check-ind ved start på tablet eller telefon, sammen med
-[Admin-O til Mac](https://github.com/WichmannLO/Admin-O-releases).
+Check-in at the start of orienteering races on an Android tablet or phone,
+together with [Admin-O for Mac](https://github.com/WichmannLO/Admin-O-releases).
+The app is in English and Danish, and follows the language of the device.
 
-**[Hent den nyeste version](https://github.com/WichmannLO/Admin-O-Android-releases/releases/latest/download/Admin-O.apk)**
-
-*Check-in at the start on an Android tablet or phone, together with Admin-O for
-Mac. The app is in Danish and English.*
+**[Download the latest version](https://github.com/WichmannLO/Admin-O-Android-releases/releases/latest/download/Admin-O.apk)**
 
 ## Installation
 
-Kræver Android 7 eller nyere.
+Requires Android 7 or newer.
 
-1. Åbn download-linket på enheden.
-2. Åbn filen `Admin-O.apk`, når den er hentet.
-3. Android spørger, om browseren må installere apps. Tryk **Indstillinger**, slå
-   **Tillad fra denne kilde** til, og gå tilbage.
-4. Tryk **Installer**, og åbn derefter appen.
+1. Open the download link on the device.
+2. Open the file `Admin-O.apk` once it has downloaded.
+3. Android asks whether the browser may install apps. Tap **Settings**, turn on
+   **Allow from this source**, and go back.
+4. Tap **Install**, then open the app.
 
-**Samsung:** Hvis installationen blokeres, så slå **Auto Blocker** fra under
-**Indstillinger → Sikkerhed og privatliv**. Slå den til igen bagefter.
+**Samsung:** if the installation is blocked, turn off **Auto Blocker** under
+**Settings → Security and privacy**. Turn it on again afterwards.
 
-## Par med løbet
+## Pair with your race
 
-1. På Mac'en: **Check-ind → Tablets → Vis parringskode**.
-2. På tabletten: tryk på QR-knappen øverst til højre, og scan koden.
+1. On the Mac: **Check-In → Tablets → Show pairing code**.
+2. On the tablet: tap the QR button in the upper right corner, and scan the code.
 
-Parringen udløber dagen efter løbet.
+The pairing expires the day after the race.
 
-## SI-enhed
+## SI station
 
-Sæt enheden i USB-porten, og tryk **OK**, når Android spørger om adgang.
+Plug the station into the USB port, and tap **OK** when Android asks for access.
 
-## Opdatering
+## Updating
 
-Hent og installér den nye fil på samme måde. Afinstallér ikke først; så mister
-du parringen og check-ind, der ikke er sendt endnu.
+Download and install the new file in the same way. Do not uninstall first, as
+that removes the pairing and any check-ins not yet sent.
