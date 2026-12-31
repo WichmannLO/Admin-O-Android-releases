@@ -14,7 +14,11 @@ Requires Android 7 or newer.
 2. Open the file `Admin-O.apk` once it has downloaded.
 3. Android asks whether the browser may install apps. Tap **Settings**, turn on
    **Allow from this source**, and go back.
-4. Tap **Install**, then open the app.
+4. Tap **Install**.
+5. **Google Play Protect** may want to scan the app first, because it does not
+   come from Google Play. Let it scan, which takes a moment, and then tap
+   **Install**. The wording and buttons differ between versions of Android.
+6. Open the app.
 
 **Samsung:** if the installation is blocked, turn off **Auto Blocker** under
 **Settings → Security and privacy**. Turn it on again afterwards.
