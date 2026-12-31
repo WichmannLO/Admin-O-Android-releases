@@ -1,7 +1,7 @@
 # Admin-O for Android
 
-Check-in at the start of orienteering races on an Android tablet or phone,
-together with [Admin-O for Mac](https://github.com/WichmannLO/Admin-O-releases).
+Check-in at the start, reading SI cards at the finish and results for
+orienteering races on an Android tablet or phone, together with [Admin-O for Mac](https://github.com/WichmannLO/Admin-O-releases).
 The app is in English and Danish, and follows the language of the device.
 
 **[Download the latest version](https://github.com/WichmannLO/Admin-O-Android-releases/releases/latest/download/Admin-O.apk)**
@@ -23,12 +23,31 @@ Requires Android 7 or newer.
 **Samsung:** if the installation is blocked, turn off **Auto Blocker** under
 **Settings → Security and privacy**. Turn it on again afterwards.
 
-## Pair with your race
+## Pair with your race (check-in and results)
 
 1. On the Mac: **Check-In → Tablets → Show pairing code**.
 2. On the tablet: tap the QR button in the upper right corner, and scan the code.
 
 The pairing expires the day after the race.
+
+## Modes
+
+The icon in the upper right corner shows what the app is doing. Tap it to choose
+**Check-In**, **Read-out**, **Results** or **Results display**.
+
+## Reading station
+
+With an SI station, the tablet can read runners' cards at the finish. The Mac
+records the result and prints the receipt, and the tablet shows class, name,
+status and time. No internet is needed, but the tablet and the Mac must be on
+the same network. This needs Admin-O for Mac 1.12.0 or newer.
+
+1. On the Mac: **Settings → Station Role → Accept cards from tablets**, and then
+   **Show pairing code**.
+2. On the tablet: choose **Read-out**, tap the QR button, and scan the code.
+
+Scan the code again if the Mac gets another network address. Stay on
+**Read-out**: cards that are waiting for the Mac are only sent from there.
 
 ## SI station
 
@@ -36,13 +55,13 @@ Plug the station into the USB port, and tap **OK** when Android asks for access.
 
 ## Results
 
-Tap **Results** at the top of check-in to see the results, search by name or
+Choose **Results** to see the results, search by name or
 club, and filter by class. New results arrive a few seconds after the card is
 read on the Mac. This needs Admin-O for Mac 1.11.0 or newer.
 
 ### Display for the runners
 
-Tap **Display** on the results page and choose a 4-digit code. The results fill
+Choose **Results display** and a 4-digit code. The results fill
 the screen, one class at a time, or two in landscape. Swipe sideways to change
 class; it turns by itself when a card is read. The display suits smaller races:
 with many cards read every minute, it changes too often.
